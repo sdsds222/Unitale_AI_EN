@@ -23,6 +23,8 @@ The interface is clean and easy to use. It can generate audio in one click, and 
 
 ### Online tool page (you need to set your own LLM and cloud native TTS project URL):
 
+https://sdsds222.github.io/Unitale_AI_EN
+
 https://sdsds222.github.io/Unitale/
 
 Version 1.5 update: LLM analysis can now create background image prompts and keep the same character features across different images. Copy the image prompts into another image generation model, then save the images into the background image blocks. After that, you can export an MP4 video with background images that match the story and with the story audio.
